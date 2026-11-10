@@ -1,0 +1,12 @@
+{
+  "name": "2641d04a-6d41-468f-bd26-2f2cff82ca5b",
+  "displayName": "Default Prompt Guardrail",
+  "action": {
+    "generativeAnswer": {
+    }
+  },
+  "llmPromptSecurity": {
+    "defaultSettings": {
+    }
+  }
+}

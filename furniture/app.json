@@ -1,0 +1,17 @@
+{
+  "name": "5bb918ea-0234-447a-9443-90e2775cfebb",
+  "displayName": "furniture",
+  "rootAgent": "Root agent",
+  "loggingSettings": {
+    "conversationLoggingSettings": {
+      "retentionWindow": "31536000s"
+    }
+  },
+  "guardrails": ["Default Safety Guardrail", "Default Prompt Guardrail"],
+  "modelSettings": {
+    "model": "gemini-3.5-flash"
+  },
+  "timeZoneSettings": {
+    "timeZone": "America/Los_Angeles"
+  }
+}

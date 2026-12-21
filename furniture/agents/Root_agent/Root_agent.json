@@ -1,5 +1,8 @@
 {
   "name": "9925736b-7640-4693-94da-5fb35de0975b",
   "displayName": "Root agent",
-  "tools": ["end_session"]
+  "tools": [
+    "end_session"
+  ],
+  "instruction": "agents/Root_agent/instruction.txt"
 }
